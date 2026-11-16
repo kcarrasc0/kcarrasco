@@ -95,10 +95,20 @@ const Conteudos = () => {
               <li>Estruturação de modelo de negócios</li>
             </ul>
           </div>
-          {/* Pode ser uma arte do quadro, logo ou uma thumbnail de vídeo */}
+          
+          {/* VÍDEO DO YOUTUBE INCORPORADO AQUI */}
           <div className={styles.quadroImagensComposicao}>
-             <div className={styles.mockVideoContainer}>
-                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+             <div className={styles.mockVideoContainer} style={{ overflow: 'hidden', padding: 0 }}>
+                <iframe 
+                  width="100%" 
+                  height="100%" 
+                  src="https://www.youtube.com/embed/B_JYAkmGsrQ" 
+                  title="YouTube video player" 
+                  frameBorder="0" 
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                  allowFullScreen
+                  style={{ border: 'none', borderRadius: '16px', display: 'block' }}
+                ></iframe>
              </div>
           </div>
         </div>
