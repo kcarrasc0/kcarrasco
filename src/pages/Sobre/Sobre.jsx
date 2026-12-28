@@ -21,8 +21,11 @@ import iconFigma from '../../assets/images/icons/iconfigma.png';
 import iconForms from '../../assets/images/icons/iconforms.png';
 import iconLooker from '../../assets/images/icons/iconlooker.png';
 import iconWordpress from '../../assets/images/icons/iconwordpress.png';
+import iconPostgresql from '../../assets/images/icons/iconpostgresql.png';
+import iconTidb from '../../assets/images/icons/icontidb.svg';
 // Seção 3 Cursos
 import Uninter from '../../assets/images/logos/uninter.png';
+import Descomplica from '../../assets/images/logos/descomplica.png';
 import Senac from '../../assets/images/logos/senac.png';
 import Mediotec from '../../assets/images/logos/mediotec.png';
 
@@ -86,6 +89,8 @@ const Sobre = () => {
               <img src={iconWordpress} alt="Wordpress" />
               <img src={iconSupabase} alt="Supabase" />
               <img src={iconSql} alt="Sql" />
+              <img src={iconPostgresql} alt="PostgreSQL" />
+              <img src={iconTidb} alt="TiDB" />
               <img src={iconFigma} alt="Figma" />
               <img src={iconCanva} alt="Canva" />
               <img src={iconTrello} alt="Trello" />
@@ -137,11 +142,11 @@ const Sobre = () => {
     {/* Card 2 - Cursando */}
     <div className={styles.courseCard}>
       <div className={styles.courseLogoContainer}>
-      <img src={Uninter} alt='Uninter'/> 
+      <img src={Descomplica} alt='Descomplica'/> 
       </div>
       <div className={styles.courseContent}>
-        <h4>Pós-Graduação - Gestão de TI</h4>
-        <p>Faculdade Uninter EAD</p>
+        <h4>Pós-Graduação - Gestão de Projetos e Metodologias Ágeis</h4>
+        <p>Faculdade Descomplica EAD</p>
         <span className={styles.cursando}>2026 - Cursando</span>
       </div>
     </div>

@@ -22,6 +22,7 @@ import dlyflow from '../../assets/images/projetos/dlyflow.png';
 import beacon from '../../assets/images/projetos/beacon.png';
 import coletivo from '../../assets/images/projetos/coletivo.jpg';
 import siteartefavela from '../../assets/images/projetos/site-artenafavela.png';
+import hubk from '../../assets/images/projetos/hubk.png';
 
 // Seção 3 - Experiência
 import logoMediotecc from '../../assets/images/logos/mediotec.png';
@@ -207,6 +208,14 @@ const ProjetosExperiencia = () => {
               <h4>Site Coletivo Arte na Favela</h4>
               <p>Dashboard administrativo para controle de contas e caixa.</p>
               <a href="https://artenafavela.vercel.app/" target="_blank" rel="noopener noreferrer" className={styles.outlineButton}>SABER MAIS</a>
+            </div>
+          </div>
+          <div className={styles.projetoCard}>
+            <img src={hubk} alt="HUBK" />
+            <div className={styles.cardContent}>
+              <h4>HUB K</h4>
+              <p>ERP financeiro pessoal aplicação full-stack real, rápida e sincronizada em tempo real entre desktop e mobile.</p>
+              <a href="https://lnkd.in/p/dWyzkGd3" className={styles.outlineButton}>SABER MAIS</a>
             </div>
           </div>
           <div className={styles.projetoCard}>
